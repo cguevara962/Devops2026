@@ -31,6 +31,5 @@ module.exports = cds.service.impl(function () {
   //   GET /catalog/$metadata          → OData metadata document
   //
   // ── WOW-moment (DEMO STEP 3) ─────────────────────────────────────────────
-  // Add here during live demo: const DB_PASSWORD = 'Workshop-Demo-2026!'
-  // grep in Compliance stage will catch it and block the Release.
+  // Live demo: paste the hardcoded credential here to trigger Compliance failure.
 });
